@@ -38,5 +38,5 @@
   "municipalities": 290,
   "bra_region_categories": 291,
   "storage": "Annual-only dataset; one Parquet file per year for municipalities existing in that year",
-  "updated_at": "2026-12-06T16:35:09+00:00"
+  "updated_at": "2026-12-13T23:06:05+00:00"
 }
